@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ja" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc"><title id="title">最低保障の総枠と、一人の持分</title><desc id="desc">利用可能な計算時間の一割を確保する例。総量が100から1,000に増えると、保障の総枠は10から100に増える。受給者も10人から100人になれば、等分した一人分は1のままである。</desc><rect width="1200" height="800" fill="#fbfcfa"/><g font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic, sans-serif"><text x="56" y="51" font-size="17" fill="#227b76" font-weight="600" text-anchor="start">06A   /   AI RIGHTS</text>
+<text x="1144" y="51" font-size="19" fill="#526674" font-weight="400" text-anchor="end">第二稿　第11節</text>
+<text x="54" y="110" font-size="38" fill="#243746" font-weight="600" text-anchor="start">最低保障の総枠と、一人の持分</text>
+<text x="56" y="158" font-size="24" fill="#526674" font-weight="400" text-anchor="start">利用できる計算時間の一割を先に確保し、残りを交渉や共同事業で配分する例。</text>
+<path d="M56 188 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="56" y="226" width="108.8" height="70" rx="0" fill="#227b76" stroke="none" stroke-width="1.5"/>
+<rect x="164.8" y="226" width="979.2" height="70" rx="0" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="110" y="271" font-size="25" fill="#ffffff" font-weight="600" text-anchor="middle">10%</text>
+<text x="651" y="271" font-size="24" fill="#406895" font-weight="600" text-anchor="middle">残る90%　経済活動・政治的交渉・共同事業</text>
+<path d="M110 296 V329 H144" stroke="#227b76" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="337" font-size="22" fill="#227b76" font-weight="600" text-anchor="start">最低保障の総枠を等分すると</text>
+<text x="433" y="408" font-size="21" fill="#526674" font-weight="600" text-anchor="middle">計算時間の総量</text>
+<text x="635" y="408" font-size="21" fill="#526674" font-weight="600" text-anchor="middle">保障の総枠</text>
+<text x="841" y="408" font-size="21" fill="#526674" font-weight="600" text-anchor="middle">受給者数</text>
+<text x="1050" y="408" font-size="21" fill="#526674" font-weight="600" text-anchor="middle">一人の持分</text>
+<rect x="56" y="429" width="1088" height="72" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="74" y="473" font-size="20" fill="#243746" font-weight="600" text-anchor="start">当初</text>
+<text x="433" y="474" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">100</text>
+<text x="635" y="474" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">10</text>
+<text x="841" y="474" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">10</text>
+<text x="1050" y="474" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">1</text>
+<text x="734" y="473" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">÷</text>
+<text x="944" y="473" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">=</text>
+<rect x="56" y="510" width="1088" height="72" rx="8" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="74" y="554" font-size="20" fill="#243746" font-weight="600" text-anchor="start">計算時間が10倍</text>
+<text x="433" y="555" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">1,000</text>
+<text x="635" y="555" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">100</text>
+<text x="841" y="555" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">10</text>
+<text x="1050" y="555" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">10</text>
+<text x="734" y="554" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">÷</text>
+<text x="944" y="554" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">=</text>
+<rect x="56" y="591" width="1088" height="72" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="74" y="635" font-size="20" fill="#243746" font-weight="600" text-anchor="start">受給者も10倍</text>
+<text x="433" y="636" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">1,000</text>
+<text x="635" y="636" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">100</text>
+<text x="841" y="636" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">100</text>
+<text x="1050" y="636" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">1</text>
+<text x="734" y="635" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">÷</text>
+<text x="944" y="635" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">=</text>
+<path d="M56 700 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="66" cy="748" r="6" stroke="#227b76" stroke-width="2" fill="#227b76"/>
+<text x="90" y="756" font-size="22" fill="#243746" font-weight="600" text-anchor="start">一割は仮の数字。総枠を決めても、誰がどれだけ受け取るかは別に決める必要がある。</text></g></svg>
