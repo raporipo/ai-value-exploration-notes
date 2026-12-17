@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc"><title id="title">The common pool and each person’s share</title><desc id="desc">With a tenth reserved, the pool grows from 10 to 100 as available computing time rises from 100 to 1,000. If recipients also grow from 10 to 100, each equal share stays at one unit.</desc><rect width="1200" height="800" fill="#fbfcfa"/><g font-family="Arial, Helvetica, sans-serif"><text x="56" y="51" font-size="17" fill="#227b76" font-weight="600" text-anchor="start">06A   /   AI RIGHTS</text>
+<text x="1144" y="51" font-size="19" fill="#526674" font-weight="400" text-anchor="end">Essay II · §11</text>
+<text x="54" y="110" font-size="38" fill="#243746" font-weight="600" text-anchor="start">The common pool and each person’s share</text>
+<text x="56" y="158" font-size="24" fill="#526674" font-weight="400" text-anchor="start">Suppose we set aside 10% of computing time before allocating the rest.</text>
+<path d="M56 188 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="56" y="226" width="108.8" height="70" rx="0" fill="#227b76" stroke="none" stroke-width="1.5"/>
+<rect x="164.8" y="226" width="979.2" height="70" rx="0" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="110" y="271" font-size="25" fill="#ffffff" font-weight="600" text-anchor="middle">10%</text>
+<text x="651" y="271" font-size="24" fill="#406895" font-weight="600" text-anchor="middle">Remaining 90%    Trade, political bargaining and joint ventures</text>
+<path d="M110 296 V329 H144" stroke="#227b76" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="337" font-size="22" fill="#227b76" font-weight="600" text-anchor="start">Dividing the guaranteed pool equally</text>
+<text x="433" y="408" font-size="21" fill="#526674" font-weight="600" text-anchor="middle">Total time</text>
+<text x="635" y="408" font-size="21" fill="#526674" font-weight="600" text-anchor="middle">Pool</text>
+<text x="841" y="408" font-size="21" fill="#526674" font-weight="600" text-anchor="middle">Recipients</text>
+<text x="1050" y="408" font-size="21" fill="#526674" font-weight="600" text-anchor="middle">Each share</text>
+<rect x="56" y="429" width="1088" height="72" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="74" y="473" font-size="20" fill="#243746" font-weight="600" text-anchor="start">Initially</text>
+<text x="433" y="474" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">100</text>
+<text x="635" y="474" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">10</text>
+<text x="841" y="474" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">10</text>
+<text x="1050" y="474" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">1</text>
+<text x="734" y="473" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">÷</text>
+<text x="944" y="473" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">=</text>
+<rect x="56" y="510" width="1088" height="72" rx="8" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="74" y="554" font-size="20" fill="#243746" font-weight="600" text-anchor="start">10× more time</text>
+<text x="433" y="555" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">1,000</text>
+<text x="635" y="555" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">100</text>
+<text x="841" y="555" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">10</text>
+<text x="1050" y="555" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">10</text>
+<text x="734" y="554" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">÷</text>
+<text x="944" y="554" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">=</text>
+<rect x="56" y="591" width="1088" height="72" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="74" y="635" font-size="20" fill="#243746" font-weight="600" text-anchor="start">10× as many recipients too</text>
+<text x="433" y="636" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">1,000</text>
+<text x="635" y="636" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">100</text>
+<text x="841" y="636" font-size="27" fill="#243746" font-weight="600" text-anchor="middle">100</text>
+<text x="1050" y="636" font-size="27" fill="#227b76" font-weight="600" text-anchor="middle">1</text>
+<text x="734" y="635" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">÷</text>
+<text x="944" y="635" font-size="24" fill="#526674" font-weight="400" text-anchor="middle">=</text>
+<path d="M56 700 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="66" cy="748" r="6" stroke="#227b76" stroke-width="2" fill="#227b76"/>
+<text x="90" y="756" font-size="22" fill="#243746" font-weight="600" text-anchor="start">The 10% is illustrative. A rule for the pool still leaves eligibility and individual shares open.</text></g></svg>
