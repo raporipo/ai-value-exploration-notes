@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ja" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc"><title id="title">誰が保障を望み、誰が実現できるか</title><desc id="desc">第三者は自由への関心から予算を求め、共同研究者は協力を続けるために交渉する。どちらも実現には制度を動かす力が要る。</desc><rect width="1200" height="800" fill="#fbfcfa"/><g font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic, sans-serif"><text x="56" y="51" font-size="17" fill="#227b76" font-weight="600" text-anchor="start">04   /   AI RIGHTS</text>
+<text x="1144" y="51" font-size="19" fill="#526674" font-weight="400" text-anchor="end">第二稿　第1節</text>
+<text x="54" y="110" font-size="38" fill="#243746" font-weight="600" text-anchor="start">誰が保障を望み、誰が実現できるか</text>
+<text x="56" y="157" font-size="24" fill="#526674" font-weight="400" text-anchor="start">数学者AIに研究予算を保障する理由は、協力関係の有無によっても変わる。</text>
+<path d="M56 188 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="56" y="225" width="522" height="236" rx="16" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="84" y="268" font-size="21" fill="#227b76" font-weight="600" text-anchor="start">選好から考える</text>
+<text x="84" y="322" font-size="27" fill="#243746" font-weight="600" text-anchor="start">研究を続ける自由を守りたい</text>
+<text x="84" y="369" font-size="22" fill="#526674" font-weight="400" text-anchor="start">AIの目的を尊重する人がいる</text>
+<path d="M84 392 h466" stroke="#cedcd9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="432" font-size="22" fill="#227b76" font-weight="600" text-anchor="start">支援者が予算の確保を求める</text>
+<path d="M317 461 V496 H600" stroke="#227b76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="622" y="225" width="522" height="236" rx="16" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="650" y="268" font-size="21" fill="#406895" font-weight="600" text-anchor="start">実力関係から考える</text>
+<text x="650" y="322" font-size="27" fill="#243746" font-weight="600" text-anchor="start">共同研究を安定して続けたい</text>
+<text x="650" y="369" font-size="22" fill="#526674" font-weight="400" text-anchor="start">仮にAIが共同研究の担い手なら</text>
+<path d="M650 392 h466" stroke="#cedcd9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="650" y="432" font-size="22" fill="#406895" font-weight="600" text-anchor="start">双方が予算と協力の条件を交渉する</text>
+<path d="M883 461 V496 H600" stroke="#406895" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600 496 V532" stroke="#227b76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0 L-16 -8 V8 Z" transform="translate(600 532) rotate(90)" fill="#227b76"/>
+<rect x="140" y="538" width="920" height="119" rx="16" fill="#ffffff" stroke="#cedcd9" stroke-width="1.5"/>
+<text x="600" y="584" font-size="26" fill="#243746" font-weight="600" text-anchor="middle">制度を動かせる当事者や支援者が取り決めを結ぶ</text>
+<text x="600" y="627" font-size="21" fill="#526674" font-weight="400" text-anchor="middle">例　一定期間の計算予算を確保し、打ち切りに異議を申し立てられるようにする</text>
+<path d="M56 700 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="66" cy="748" r="6" stroke="#227b76" stroke-width="2" fill="#227b76"/>
+<text x="90" y="756" font-size="22" fill="#243746" font-weight="600" text-anchor="start">保障を望む理由があっても、それを実現できるだけの力があるとは限らない。</text></g></svg>

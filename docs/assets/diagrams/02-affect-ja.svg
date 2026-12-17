@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ja" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc"><title id="title">不快を感じることと、避けること</title><desc id="desc">危険の評価は機能的情動を通じて回避や報告につながりうる。不快の成立や、不快から動機・報告への経路は仮説として分けて描く。</desc><rect width="1200" height="800" fill="#fbfcfa"/><g font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic, sans-serif"><text x="56" y="51" font-size="17" fill="#227b76" font-weight="600" text-anchor="start">02   /   CONSCIOUSNESS</text>
+<text x="1144" y="51" font-size="19" fill="#526674" font-weight="400" text-anchor="end">第一稿　第8〜9節</text>
+<text x="54" y="110" font-size="38" fill="#243746" font-weight="600" text-anchor="start">不快を感じることと、避けること</text>
+<text x="56" y="157" font-size="24" fill="#526674" font-weight="400" text-anchor="start">実線は機能的な経路の例。破線は、経験との関係について検討したい仮説を示す。</text>
+<path d="M56 188 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="56" y="292" width="228" height="108" rx="16" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="170.0" y="340.0" font-size="25" fill="#406895" font-weight="600" text-anchor="middle">状況の評価</text>
+<text x="170.0" y="375.0" font-size="20" fill="#526674" font-weight="400" text-anchor="middle">危険を検出する</text>
+<rect x="370" y="292" width="268" height="108" rx="16" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="504.0" y="340.0" font-size="25" fill="#227b76" font-weight="600" text-anchor="middle">機能的情動</text>
+<text x="504.0" y="375.0" font-size="20" fill="#526674" font-weight="400" text-anchor="middle">注意や学習を調整</text>
+<rect x="727" y="292" width="190" height="108" rx="16" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="822.0" y="340.0" font-size="25" fill="#227b76" font-weight="600" text-anchor="middle">回避動機</text>
+<text x="822.0" y="375.0" font-size="20" fill="#526674" font-weight="400" text-anchor="middle">離れたい</text>
+<rect x="992" y="292" width="152" height="108" rx="16" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="1068.0" y="340.0" font-size="25" fill="#227b76" font-weight="600" text-anchor="middle">行動</text>
+<text x="1068.0" y="375.0" font-size="20" fill="#526674" font-weight="400" text-anchor="middle">逃げる</text>
+<path d="M284 346 H364" stroke="#227b76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0 L-16 -8 V8 Z" transform="translate(364 346) rotate(0)" fill="#227b76"/>
+<path d="M638 346 H721" stroke="#227b76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0 L-16 -8 V8 Z" transform="translate(721 346) rotate(0)" fill="#227b76"/>
+<path d="M917 346 H986" stroke="#227b76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0 L-16 -8 V8 Z" transform="translate(986 346) rotate(0)" fill="#227b76"/>
+<rect x="370" y="510" width="268" height="108" rx="16" fill="#fcf0e6" stroke="none" stroke-width="1.5"/>
+<text x="504.0" y="558.0" font-size="25" fill="#a35a32" font-weight="600" text-anchor="middle">不快な経験？</text>
+<text x="504.0" y="593.0" font-size="20" fill="#526674" font-weight="400" text-anchor="middle">つらさを感じる</text>
+<rect x="873" y="510" width="271" height="108" rx="16" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="1008.5" y="558.0" font-size="25" fill="#406895" font-weight="600" text-anchor="middle">言語による報告</text>
+<text x="1008.5" y="593.0" font-size="20" fill="#526674" font-weight="400" text-anchor="middle">「怖い」と伝える</text>
+<path d="M504 400 V504" stroke="#a35a32" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 9"/>
+<path d="M0 0 L-16 -8 V8 Z" transform="translate(504 504) rotate(90)" fill="#a35a32"/>
+<path d="M638 547 Q822 547 822 406" stroke="#a35a32" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 9"/>
+<path d="M0 0 L-16 -8 V8 Z" transform="translate(822 406) rotate(-90)" fill="#a35a32"/>
+<path d="M638 582 H867" stroke="#a35a32" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 9"/>
+<path d="M0 0 L-16 -8 V8 Z" transform="translate(867 582) rotate(0)" fill="#a35a32"/>
+<path d="M595 400 V453 H804" stroke="#406895" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M824 453 H1010 V504" stroke="#406895" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0 L-16 -8 V8 Z" transform="translate(1010 504) rotate(90)" fill="#406895"/>
+<text x="56" y="252" font-size="21" fill="#526674" font-weight="600" text-anchor="start">刺激に応じた働き</text>
+<text x="56" y="568" font-size="21" fill="#a35a32" font-weight="600" text-anchor="start">経験についての仮説</text>
+<path d="M56 700 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="66" cy="748" r="6" stroke="#227b76" stroke-width="2" fill="#227b76"/>
+<text x="90" y="756" font-size="22" fill="#243746" font-weight="600" text-anchor="start">行動や訴えが消えたとき、不快も消えたかどうかは別に確かめる必要がある。</text></g></svg>

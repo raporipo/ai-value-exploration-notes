@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc"><title id="title">Does experience arise? How does it feel?</title><desc id="desc">Absence of experience sits outside the scale. If experience occurs it may be painful, neutral or pleasant. The example assumes these designs are possible.</desc><rect width="1200" height="800" fill="#fbfcfa"/><g font-family="Arial, Helvetica, sans-serif"><text x="56" y="51" font-size="17" fill="#227b76" font-weight="600" text-anchor="start">08   /   SENTIENCE ENGINEERING</text>
+<text x="1144" y="51" font-size="19" fill="#526674" font-weight="400" text-anchor="end">Essay III · §2</text>
+<text x="54" y="110" font-size="38" fill="#243746" font-weight="600" text-anchor="start">Does experience arise? How does it feel?</text>
+<text x="56" y="157" font-size="24" fill="#526674" font-weight="400" text-anchor="start">Imagine AIs doing the same work. Their experiences, if any, could differ.</text>
+<path d="M56 188 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="56" y="347" width="278" height="152" rx="16" fill="#edf1ef" stroke="none" stroke-width="1.5"/>
+<text x="195.0" y="417.0" font-size="25" fill="#243746" font-weight="600" text-anchor="middle">No experience</text>
+<text x="195.0" y="452.0" font-size="20" fill="#526674" font-weight="400" text-anchor="middle">No pleasure or pain</text>
+<path d="M388 228 V660" stroke="#80939c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 9"/>
+<text x="770" y="244" font-size="23" fill="#243746" font-weight="600" text-anchor="middle">Experience occurs</text>
+<rect x="531" y="273" width="602" height="90" rx="16" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="559" y="326" font-size="23" fill="#227b76" font-weight="600" text-anchor="start">Pleasant</text>
+<text x="1105" y="326" font-size="20" fill="#526674" font-weight="400" text-anchor="end">Create pleasure</text>
+<rect x="531" y="399" width="602" height="90" rx="16" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="559" y="452" font-size="23" fill="#406895" font-weight="600" text-anchor="start">Neutral</text>
+<text x="1105" y="452" font-size="20" fill="#526674" font-weight="400" text-anchor="end">End pain, retain experience</text>
+<rect x="531" y="525" width="602" height="90" rx="16" fill="#fcf0e6" stroke="none" stroke-width="1.5"/>
+<text x="559" y="578" font-size="23" fill="#a35a32" font-weight="600" text-anchor="start">Painful</text>
+<text x="1105" y="578" font-size="20" fill="#526674" font-weight="400" text-anchor="end">Suffering occurs</text>
+<path d="M477 570 V321" stroke="#227b76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0 L-16 -8 V8 Z" transform="translate(477 321) rotate(-90)" fill="#227b76"/>
+<text x="477" y="289" font-size="20" fill="#227b76" font-weight="600" text-anchor="middle">Pleasure</text>
+<text x="477" y="610" font-size="20" fill="#a35a32" font-weight="600" text-anchor="middle">Pain</text>
+<text x="195" y="551" font-size="20" fill="#526674" font-weight="400" text-anchor="middle">Outside the scale</text>
+<path d="M56 700 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="66" cy="748" r="6" stroke="#227b76" stroke-width="2" fill="#227b76"/>
+<text x="90" y="756" font-size="22" fill="#243746" font-weight="600" text-anchor="start">Preventing experience and removing suffering can both leave no pain. They are distinct aims.</text></g></svg>

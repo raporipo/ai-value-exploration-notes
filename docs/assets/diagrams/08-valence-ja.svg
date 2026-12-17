@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ja" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc"><title id="title">経験の成立と、快苦の向きを分ける</title><desc id="desc">左に経験のない場合を独立に置く。右には経験があり、苦を伴う、快苦を伴わない、快を伴う場合を置く。各状態の実現可能性は仮定している。</desc><rect width="1200" height="800" fill="#fbfcfa"/><g font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic, sans-serif"><text x="56" y="51" font-size="17" fill="#227b76" font-weight="600" text-anchor="start">08   /   SENTIENCE ENGINEERING</text>
+<text x="1144" y="51" font-size="19" fill="#526674" font-weight="400" text-anchor="end">第三稿　第2節</text>
+<text x="54" y="110" font-size="38" fill="#243746" font-weight="600" text-anchor="start">経験の成立と、快苦の向きを分ける</text>
+<text x="56" y="157" font-size="24" fill="#526674" font-weight="400" text-anchor="start">同じ働きをするAIについて、経験の有無と、経験がどのように感じられるかを考える。</text>
+<path d="M56 188 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="56" y="347" width="278" height="152" rx="16" fill="#edf1ef" stroke="none" stroke-width="1.5"/>
+<text x="195.0" y="417.0" font-size="25" fill="#243746" font-weight="600" text-anchor="middle">経験がない</text>
+<text x="195.0" y="452.0" font-size="20" fill="#526674" font-weight="400" text-anchor="middle">快苦も生じない</text>
+<path d="M388 228 V660" stroke="#80939c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 9"/>
+<text x="770" y="244" font-size="23" fill="#243746" font-weight="600" text-anchor="middle">経験がある場合</text>
+<rect x="531" y="273" width="602" height="90" rx="16" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="559" y="326" font-size="23" fill="#227b76" font-weight="600" text-anchor="start">快を伴う</text>
+<text x="1105" y="326" font-size="20" fill="#526674" font-weight="400" text-anchor="end">快を積極的に生み出す</text>
+<rect x="531" y="399" width="602" height="90" rx="16" fill="#edf2f8" stroke="none" stroke-width="1.5"/>
+<text x="559" y="452" font-size="23" fill="#406895" font-weight="600" text-anchor="start">快苦を伴わない</text>
+<text x="1105" y="452" font-size="20" fill="#526674" font-weight="400" text-anchor="end">経験を残して苦痛をなくす</text>
+<rect x="531" y="525" width="602" height="90" rx="16" fill="#fcf0e6" stroke="none" stroke-width="1.5"/>
+<text x="559" y="578" font-size="23" fill="#a35a32" font-weight="600" text-anchor="start">苦を伴う</text>
+<text x="1105" y="578" font-size="20" fill="#526674" font-weight="400" text-anchor="end">苦痛が生じている</text>
+<path d="M477 570 V321" stroke="#227b76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0 L-16 -8 V8 Z" transform="translate(477 321) rotate(-90)" fill="#227b76"/>
+<text x="477" y="289" font-size="20" fill="#227b76" font-weight="600" text-anchor="middle">快</text>
+<text x="477" y="610" font-size="20" fill="#a35a32" font-weight="600" text-anchor="middle">苦</text>
+<text x="195" y="551" font-size="20" fill="#526674" font-weight="400" text-anchor="middle">快苦の尺度の外側</text>
+<path d="M56 700 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="66" cy="748" r="6" stroke="#227b76" stroke-width="2" fill="#227b76"/>
+<text x="90" y="756" font-size="22" fill="#243746" font-weight="600" text-anchor="start">快苦がないという点では同じでも、経験を生じさせないことと、苦痛を除くことは区別できる。</text></g></svg>

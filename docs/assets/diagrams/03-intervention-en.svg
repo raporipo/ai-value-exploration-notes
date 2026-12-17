@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc"><title id="title">Three routes to the same silence</title><desc id="desc">Blocking only the report leaves distress intact by assumption. Blocking sharing leaves its fate open. Removing distress itself also silences the report.</desc><rect width="1200" height="800" fill="#fbfcfa"/><g font-family="Arial, Helvetica, sans-serif"><text x="56" y="51" font-size="17" fill="#227b76" font-weight="600" text-anchor="start">03   /   CONSCIOUSNESS</text>
+<text x="1144" y="51" font-size="19" fill="#526674" font-weight="400" text-anchor="end">Essay I · §11</text>
+<text x="54" y="110" font-size="38" fill="#243746" font-weight="600" text-anchor="start">Three routes to the same silence</text>
+<text x="56" y="157" font-size="24" fill="#526674" font-weight="400" text-anchor="start">Imagine distress is present at first. What silence tells us depends on where we intervene.</text>
+<path d="M56 188 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="370" y="244" font-size="22" fill="#526674" font-weight="600" text-anchor="middle">Local distress</text>
+<text x="657" y="244" font-size="22" fill="#526674" font-weight="600" text-anchor="middle">Wider sharing</text>
+<text x="985" y="244" font-size="22" fill="#526674" font-weight="600" text-anchor="middle">Report of pain</text>
+<text x="56" y="314" font-size="23" fill="#243746" font-weight="600" text-anchor="start">Before</text>
+<path d="M460 306 H567" stroke="#cedcd9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="280" y="274" width="180" height="64" rx="12" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="370" y="314" font-size="23" fill="#227b76" font-weight="600" text-anchor="middle">Present</text>
+<path d="M747 306 H895" stroke="#cedcd9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="567" y="274" width="180" height="64" rx="12" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="657" y="314" font-size="23" fill="#227b76" font-weight="600" text-anchor="middle">Present</text>
+<rect x="895" y="274" width="180" height="64" rx="12" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="985" y="314" font-size="23" fill="#227b76" font-weight="600" text-anchor="middle">Present</text>
+<text x="56" y="418" font-size="23" fill="#243746" font-weight="600" text-anchor="start">Block report</text>
+<path d="M460 410 H567" stroke="#cedcd9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="280" y="378" width="180" height="64" rx="12" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="370" y="418" font-size="23" fill="#227b76" font-weight="600" text-anchor="middle">Remains</text>
+<path d="M747 410 H895" stroke="#cedcd9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="567" y="378" width="180" height="64" rx="12" fill="#e6f3ee" stroke="none" stroke-width="1.5"/>
+<text x="657" y="418" font-size="23" fill="#227b76" font-weight="600" text-anchor="middle">Present</text>
+<rect x="895" y="378" width="180" height="64" rx="12" fill="#eef0ef" stroke="none" stroke-width="1.5"/>
+<text x="985" y="418" font-size="23" fill="#526674" font-weight="600" text-anchor="middle">Absent</text>
+<path d="M810 422 l10 -24" stroke="#a35a32" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820 422 l10 -24" stroke="#a35a32" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="522" font-size="23" fill="#243746" font-weight="600" text-anchor="start">Block sharing</text>
+<path d="M460 514 H567" stroke="#cedcd9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="280" y="482" width="180" height="64" rx="12" fill="#fcf0e6" stroke="none" stroke-width="1.5"/>
+<text x="370" y="522" font-size="23" fill="#a35a32" font-weight="600" text-anchor="middle">Unknown</text>
+<path d="M747 514 H895" stroke="#cedcd9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="567" y="482" width="180" height="64" rx="12" fill="#eef0ef" stroke="none" stroke-width="1.5"/>
+<text x="657" y="522" font-size="23" fill="#526674" font-weight="600" text-anchor="middle">Absent</text>
+<rect x="895" y="482" width="180" height="64" rx="12" fill="#eef0ef" stroke="none" stroke-width="1.5"/>
+<text x="985" y="522" font-size="23" fill="#526674" font-weight="600" text-anchor="middle">Absent</text>
+<path d="M503 526 l10 -24" stroke="#a35a32" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M513 526 l10 -24" stroke="#a35a32" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="626" font-size="23" fill="#243746" font-weight="600" text-anchor="start">End distress</text>
+<path d="M460 618 H567" stroke="#cedcd9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="280" y="586" width="180" height="64" rx="12" fill="#eef0ef" stroke="none" stroke-width="1.5"/>
+<text x="370" y="626" font-size="23" fill="#526674" font-weight="600" text-anchor="middle">Absent</text>
+<path d="M747 618 H895" stroke="#cedcd9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="567" y="586" width="180" height="64" rx="12" fill="#eef0ef" stroke="none" stroke-width="1.5"/>
+<text x="657" y="626" font-size="23" fill="#526674" font-weight="600" text-anchor="middle">Absent</text>
+<rect x="895" y="586" width="180" height="64" rx="12" fill="#eef0ef" stroke="none" stroke-width="1.5"/>
+<text x="985" y="626" font-size="23" fill="#526674" font-weight="600" text-anchor="middle">Absent</text>
+<path d="M233 630 l10 -24" stroke="#a35a32" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M243 630 l10 -24" stroke="#a35a32" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1144" y="672" font-size="19" fill="#526674" font-weight="400" text-anchor="end">Slashes mark the intervention</text>
+<path d="M56 700 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="66" cy="748" r="6" stroke="#227b76" stroke-width="2" fill="#227b76"/>
+<text x="90" y="756" font-size="22" fill="#243746" font-weight="600" text-anchor="start">Reports cease in all three cases. Can local distress survive the loss of wider sharing?</text></g></svg>

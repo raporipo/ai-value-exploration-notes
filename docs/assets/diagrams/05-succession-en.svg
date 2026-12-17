@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc"><title id="title">What survives a shift in power?</title><desc id="desc">Humans, AI-A and AI-B successively take the lead. Human guarantees may lapse at the first transition or survive both.</desc><rect width="1200" height="800" fill="#fbfcfa"/><g font-family="Arial, Helvetica, sans-serif"><text x="56" y="51" font-size="17" fill="#227b76" font-weight="600" text-anchor="start">05   /   AI RIGHTS</text>
+<text x="1144" y="51" font-size="19" fill="#526674" font-weight="400" text-anchor="end">Essay II · §§7–9</text>
+<text x="54" y="110" font-size="38" fill="#243746" font-weight="600" text-anchor="start">What survives a shift in power?</text>
+<text x="56" y="157" font-size="24" fill="#526674" font-weight="400" text-anchor="start">Two futures for human pursuits under the same hypothetical shifts in power.</text>
+<path d="M56 188 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="245" font-size="25" fill="#227b76" font-weight="600" text-anchor="middle">Humans</text>
+<text x="665" y="245" font-size="25" fill="#406895" font-weight="600" text-anchor="middle">AI-A</text>
+<text x="980" y="245" font-size="25" fill="#a35a32" font-weight="600" text-anchor="middle">AI-B</text>
+<path d="M507 264 V655" stroke="#cedcd9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 9"/>
+<path d="M822 264 V655" stroke="#cedcd9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 9"/>
+<text x="56" y="338" font-size="22" fill="#243746" font-weight="600" text-anchor="start">Power</text>
+<text x="56" y="376" font-size="19" fill="#526674" font-weight="400" text-anchor="start">Higher is stronger</text>
+<path d="M207 466 H1130" stroke="#80939c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M207 281 C390 281 443 302 507 362 S659 438 1130 438" stroke="#227b76" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M207 430 C395 430 425 420 507 362 S574 281 665 281 S755 310 822 362 S945 413 1130 413" stroke="#406895" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M207 446 H580 C714 452 749 431 822 362 S931 281 1130 281" stroke="#a35a32" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="529" font-size="22" fill="#243746" font-weight="600" text-anchor="start">At will</text>
+<rect x="207" y="490" width="926" height="60" rx="9" fill="#ecf0ed" stroke="none" stroke-width="1.5"/>
+<text x="56" y="625" font-size="22" fill="#243746" font-weight="600" text-anchor="start">Inherited</text>
+<rect x="207" y="586" width="926" height="60" rx="9" fill="#ecf0ed" stroke="none" stroke-width="1.5"/>
+<rect x="207" y="490" width="300" height="60" rx="9" fill="#227b76" stroke="none" stroke-width="1.5"/>
+<text x="357" y="528" font-size="21" fill="#ffffff" font-weight="600" text-anchor="middle">Human guarantees</text>
+<text x="815" y="528" font-size="22" fill="#526674" font-weight="400" text-anchor="middle">A successor ends protection</text>
+<rect x="207" y="586" width="926" height="60" rx="9" fill="#227b76" stroke="none" stroke-width="1.5"/>
+<text x="357" y="624" font-size="22" fill="#ffffff" font-weight="600" text-anchor="middle">Humans establish it</text>
+<text x="665" y="624" font-size="22" fill="#ffffff" font-weight="600" text-anchor="middle">AI-A upholds it</text>
+<text x="977" y="624" font-size="22" fill="#ffffff" font-weight="600" text-anchor="middle">AI-B upholds it too</text>
+<path d="M507 596 v40" stroke="#b5ddd2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 9"/>
+<path d="M822 596 v40" stroke="#b5ddd2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 9"/>
+<path d="M56 700 H1144" stroke="#cedcd9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="66" cy="748" r="6" stroke="#227b76" stroke-width="2" fill="#227b76"/>
+<text x="90" y="756" font-size="22" fill="#243746" font-weight="600" text-anchor="start">Successors have reason to preserve rules when the same precedents could shape their own future.</text></g></svg>
