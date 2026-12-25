@@ -25,6 +25,7 @@
 
 ## English explorations
 - [Reflective Aggregation Based on Agent-Side Responses](en/explorations/reflective-aggregation/)
+- [What It Means to Inherit Santayana’s Philosophy](en/explorations/inheriting-santayana/)
 - [Paperclip Maximizer](en/explorations/paperclip-maximizer/)
 - [Simulation Uncertainty](en/explorations/simulation-uncertainty/)
 - [Curated-Environment Hypothesis Space](en/explorations/curated-environment-hypothesis-space/)
@@ -73,6 +74,7 @@
 - [反省的不確実性と不可逆コミットメント](theses/reflective-uncertainty-irreversible-commitment/)
 - [Explorations](explorations/)
 - [主体側の応答に基づく反省的集約](explorations/reflective-aggregation/)
+- [サンタヤーナを継承するということ](explorations/inheriting-santayana/)
 - [政治的主体性の物質的基盤](explorations/material-basis-political-agency/)
 - [ASI能力拡散は安全にできるか](explorations/asi-diffusion-civilizational-resilience/)
 - [実践](practice/)
