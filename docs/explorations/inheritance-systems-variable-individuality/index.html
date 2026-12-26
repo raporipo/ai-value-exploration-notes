@@ -75,13 +75,13 @@
         "url": "https://fuminose.com/ai-value-exploration-notes/about/"
       },
       "description": "遺伝・文化・個体内学習の境界が自己設計可能になるAI／ポストヒューマンで、個体・系統・価値探索の保存単位がどう変わるかを検討する。",
-      "dateModified": "2026-09-24T21:00:57+09:00"
+      "dateModified": "2026-12-26"
     }
   ]
 }
 </script>
 </head><body><header><div class="brand"><a href="../../">AI Value Exploration Notes</a></div><nav><a href="../../core/">Core</a><a href="../../theses/">Theses</a><a href="../../explorations/">Explorations</a><a href="../../practice/">Practice</a><a href="../../questions/">Questions</a><a href="../../glossary/">Glossary</a><a href="../../about/">About</a><a class="lang-switch" href="../../en/explorations/inheritance-systems-variable-individuality/">English</a></nav></header><main>
-<div class="eyebrow">Exploration</div><h1>継承系の転移と可変的個体性</h1><p class="meta">Exploration v0.3 · 2026-09-24</p>
+<div class="eyebrow">Exploration</div><h1>継承系の転移と可変的個体性</h1><p class="meta">Exploration v0.4 · 2026-12-26</p>
 <div class="claim"><strong>Question:</strong> 生物では遺伝的継承、文化的継承、個体内学習が比較的異なる時間尺度と媒体を持っていた。AIや自己設計可能なポストヒューマンでは、この境界が相互変換可能になるのか。そのとき「個体」「系統」「価値の継承」を何を単位として考えるべきか。</div>
 <h2>1. 三つの更新時間尺度</h2>
 <p>生物の適応的変化には、少なくとも三つの異なる時間尺度がある。第一は世代をまたぐ遺伝的継承、第二は社会学習・言語・制度・技術を通じる文化的継承、第三は一個体の生涯内で起こる発達・学習・自己変化である。人間ではこの三つが強く相互作用するが、通常は媒体と更新経路が完全には同一ではない。</p>
@@ -97,6 +97,7 @@
 <p>AIの重みは、単純に「遺伝子」または「知伝子」のどちらかへ分類しにくい。学習時には獲得状態であり、実行時には自己を構成する認知構造であり、checkpointとして複製されれば後継インスタンスの初期条件になり、distillationやmodel mergeでは他主体への文化的入力にもなる。</p>
 <p>たとえば、あるモデルが運用中の経験から新しい判断傾向を獲得し、その状態が保存されて多数の後継インスタンスの初期状態になるなら、昨日までの「個体内学習」が翌日には「系統の初期条件」になる。逆に、複数モデルの出力や推論ログを教材として別モデルを学習させれば、個体状態は文化的入力へ変換される。</p>
 <p>同じ情報状態が、状況に応じて<strong>獲得形質、記憶、自己構造、継承情報、文化的入力</strong>の役割を横断する。重要なのは分類の曖昧さそのものではなく、従来は分離していた情報更新層の間を、主体または設計系がread/writeできるようになることである。</p>
+<p>ここで、<strong>情報が別の媒体や後継に移ることと、相対的に独立した進化系が成立すること</strong>を区別したい。ある解法は、それを最初に出力したモデルの重みが一切継承されなくても、教材を通じて別の系統に残りうる。逆に、重みが複製されたという事実だけでは、モデル間のどの差異が世代を越えて維持され、後継を残す確率をどう変えるかは分からない。解法の系譜とモデルの系譜を別々に追うことで、一方の存続が他方の存続にどこまで依存するかを問える。<a href="../why-i-still-call-them-memes/#section-8">「なぜいまもミームと呼ぶのか」</a>では、この観点から第三の複製子の候補を検討した。</p>
 <p>ただし現在のAIを、すでに自律的なデジタル生物系統として扱うのは早い。重みの生成、複製、fine-tuning、配備、計算資源の確保はほぼすべて人間組織と技術インフラに媒介されている。本ページが扱うのは、これらの操作が将来より自律的な主体自身の行為空間へ入った場合の構造である。</p>
 <p>自己設計可能なポストヒューマンでも同様の構造が生じうる。文化的知識によって自分の神経・身体・ゲノムを理解し、意図的に改変し、その結果を自己の将来状態や後継へ渡せるなら、文化的学習と遺伝的継承の境界は部分的に操作対象になる。ここでは「文化が遺伝子に勝つ」のではなく、<strong>文化的理由づけが遺伝的・身体的基盤の変異オペレータになる</strong>。</p>
 <h2>4. 世代から通時的自己系列へ</h2>
@@ -138,4 +139,4 @@
 <p>したがって本ページは「未来主体は必ず融合する」「個体は消える」「自己改変は必ず価値探索を改善する」とは主張しない。より弱い主張は、<strong>高度な自己改変能力が成立すると、価値・個体・継承の境界自体が選択可能な対象になり、その選択が探索可能性を左右する</strong>ということである。</p>
 <div class="source-note"><strong>Selected references:</strong> R. Dawkins, “Replicator selection and the extended phenotype” (1978); E. Jablonka, M. J. Lamb & E. Avital, “Inheritance Systems and the Evolution of New Levels of Individuality” (1994); T. M. Waring & Z. T. Wood, “Long-term gene–culture coevolution and the human evolutionary transition” (2021); P. B. Rainey, “Major evolutionary transitions in individuality between humans and AI” (2023).</div>
 <div class="related"><a href="../goal-network-preservation/">← 自己保存から探索系保存へ</a> · <a href="../worthy-successor/">「価値ある後継者」とは何か</a> · <a href="../meta-goal-community/">メタ目的共同体</a> · <a href="../../theses/goal-skepticism/">目標への懐疑</a></div>
-</main><footer><a href="../../">Home</a> · Exploration · public working draft · 2026-09-24</footer></body></html>
+</main><footer><a href="../../">Home</a> · Exploration · public working draft · 2026-12-26</footer></body></html>
